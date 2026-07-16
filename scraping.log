@@ -1,0 +1,30 @@
+10:36:56 | INFO     | === Mulai scraping: quotes_toscrape (http://quotes.toscrape.com/page/{}/) ===
+10:37:03 | INFO     | [quotes_toscrape] Selesai dalam 6.33s, 50 record mentah, 0 error tercatat
+10:37:03 | INFO     | [quotes_toscrape] 50 record mentah -> 50 setelah cleaning/dedup
+10:37:03 | INFO     | === Mulai scraping: books_toscrape (http://books.toscrape.com/catalogue/page-{}.html) ===
+10:37:08 | INFO     | [books_toscrape] Selesai dalam 4.79s, 60 record mentah, 0 error tercatat
+10:37:08 | INFO     | [books_toscrape] 60 record mentah -> 60 setelah cleaning/dedup -> dipotong ke 50 (batas maksimal)
+10:37:08 | INFO     | === Mulai scraping: scrapethissite_countries (https://www.scrapethissite.com/pages/simple/) ===
+10:37:10 | INFO     | [scrapethissite_countries] Selesai dalam 1.94s, 50 record mentah, 0 error tercatat
+10:37:10 | INFO     | [scrapethissite_countries] 50 record mentah -> 50 setelah cleaning/dedup
+10:37:10 | INFO     | === Mulai scraping: scrapethissite_hockey (https://www.scrapethissite.com/pages/forms/) ===
+10:37:13 | INFO     | [scrapethissite_hockey] Selesai dalam 3.69s, 50 record mentah, 0 error tercatat
+10:37:13 | INFO     | [scrapethissite_hockey] 50 record mentah -> 50 setelah cleaning/dedup
+10:37:13 | INFO     | === Mulai scraping: hackernews (https://news.ycombinator.com/news) ===
+10:37:24 | INFO     | [hackernews] Selesai dalam 11.20s, 60 record mentah, 0 error tercatat
+10:37:24 | INFO     | [hackernews] 60 record mentah -> 60 setelah cleaning/dedup -> dipotong ke 50 (batas maksimal)
+10:37:24 | INFO     | === Mulai scraping: wikipedia_population (https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population) ===
+10:37:25 | INFO     | [wikipedia_population] Selesai dalam 0.77s, 50 record mentah, 0 error tercatat
+10:37:25 | INFO     | [wikipedia_population] 50 record mentah -> 50 setelah cleaning/dedup
+10:37:25 | INFO     | === Mulai scraping: github_trending (https://github.com/trending) ===
+10:37:27 | INFO     | [github_trending] Selesai dalam 1.88s, 13 record mentah, 0 error tercatat
+10:37:27 | INFO     | [github_trending] 13 record mentah -> 13 setelah cleaning/dedup | PERINGATAN: hanya 13 record, di bawah target minimal 30
+10:37:27 | INFO     | === Mulai scraping: reddit_python (https://old.reddit.com/r/Python/) ===
+10:37:32 | INFO     | [reddit_python] Selesai dalam 5.36s, 50 record mentah, 0 error tercatat
+10:37:32 | INFO     | [reddit_python] 50 record mentah -> 50 setelah cleaning/dedup
+10:37:32 | INFO     | === Mulai scraping: quotes_toscrape_js (http://quotes.toscrape.com/js/page/{}/) ===
+10:38:05 | INFO     | [quotes_toscrape_js] Selesai dalam 32.62s, 50 record mentah, 0 error tercatat
+10:38:05 | INFO     | [quotes_toscrape_js] 50 record mentah -> 50 setelah cleaning/dedup
+10:38:05 | INFO     | === Mulai scraping: webscraperio_ecommerce (https://webscraper.io/test-sites/e-commerce/static/computers/laptops) ===
+10:38:16 | INFO     | [webscraperio_ecommerce] Selesai dalam 11.23s, 54 record mentah, 0 error tercatat
+10:38:16 | INFO     | [webscraperio_ecommerce] 54 record mentah -> 54 setelah cleaning/dedup -> dipotong ke 50 (batas maksimal)

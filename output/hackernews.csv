@@ -1,0 +1,51 @@
+﻿title,url,score,author,comments
+Inkling: Our Open-Weights Model,https://thinkingmachines.ai/news/introducing-inkling/,766 points,vimarsh6739,196 comments
+SQLite should have (Rust-style) editions,https://mort.coffee/home/sqlite-editions/,146 points,gnyeki,59 comments
+"G# – A modern .NET language with Go, Kotlin, and Swift ergonomics",https://davidobando.github.io/gsharp/,49 points,serial_dev,16 comments
+Grok Build is open source,https://github.com/xai-org/grok-build,309 points,skp1995,350 comments
+"Governments, companies, nonprofits should invest in free, open source AI [pdf]",https://www.siegelendowment.org/wp-content/uploads/2026/07/fortune-david-siegel-open-source-ai.pdf,112 points,bilsbie,48 comments
+Bluesky Trademarks ATProto,https://atproto.com/blog/at-protocol-trademark,22 points,chaosharmonic,6 comments
+Stripe and Advent have made a joint offer to acquire PayPal – sources,https://www.reuters.com/business/finance/stripe-advent-offer-buy-paypal-more-than-53-billion-sources-say-2026-07-15/,382 points,rvz,217 comments
+The Tokio/Rayon Trap and Why Async/Await Fails Concurrency,https://pmbanugo.me/blog/why-async-await-complect-concurrency,8 points,LAC-Tech,1 comment
+LLM Networking with MikroTik,https://blog.greg.technology/2026/07/14/llm-networking-with-mikrotik.html,61 points,gregsadetsky,24 comments
+"Metal-Organic Frameworks, Chemistry's New Miracle Materials (2018)",https://chemistry.berkeley.edu/news/meet-metal-organic-frameworks-chemistry%E2%80%99s-new-miracle-materials,43 points,andsoitis,10 comments
+"CatchCat – Pokémon Go for Cats, IRL",https://www.catchcat.lol/,16 points,marojejian,3 comments
+Job queues are deceptively tricky,https://typesanitizer.com/blog/job-queues.html,39 points,ingve,7 comments
+Show HN: One More Letter,https://playonemoreletter.com/,55 points,hmate9,31 comments
+Running Gemma 4 26B at 5 tokens/sec on a 13-year-old Xeon with no GPU,https://www.neomindlabs.com/2026/06/08/running-gemma-4-26b-at-5-tokens-sec-on-a-13-year-old-xeon-with-no-gpu/,251 points,neomindryan,162 comments
+Command Line Interface Guidelines,https://clig.dev/,86 points,subset,16 comments
+"Duskers, the scary command line game, is getting a sequel",https://elbowgreasegames.substack.com/p/misfits-attic-announces-duskers-20,103 points,spacemarine1,27 comments
+Nul Characters in Strings in SQLite,https://sqlite.org/nulinstr.html,38 points,basilikum,10 comments
+Book prizes don't work how you think,https://rebeccamakkai.substack.com/p/book-prizes-dont-work-how-you-think,93 points,samclemens,46 comments
+"Brainless: Shadcn components that look like Claude Code, Codex and Grok",https://brainless.swerdlow.dev,107 points,benswerd,22 comments
+"Prioritize mental health, and why communication is so important",https://ramones.dev/posts/mental-health/,301 points,ramon156,257 comments
+Voxatron,https://www.lexaloffle.com/voxatron.php,75 points,lsferreira42,19 comments
+Collection of Digital Clock Designs,https://clocks.dev,197 points,levmiseri,36 comments
+Mysteries of Telegram Data Centers (2022),https://dev.moe/en/3025,246 points,theanonymousone,133 comments
+P2P local file transfer based on WebRTC,https://pairdrop.net/,41 points,halb,16 comments
+Designing APIs for Agents,https://www.freestyle.sh/blog/opinion/designing-apis-for-agents,59 points,benswerd,31 comments
+Artie (YC S23) Is Hiring Software Engineers,https://jobs.ashbyhq.com/artie,nan,nan,nan
+Show HN: misa77 - a codec that decodes 2x faster than LZ4 (at better ratios),https://github.com/welcome-to-the-sunny-side/misa77,136 points,nonadhocproblem,40 comments
+"Today I Rescued 7,234 Old GIFs",https://danq.me/2026/07/10/rescuing-7234-gifs/,117 points,birdculture,12 comments
+Towards a harness that can do anything,https://eardatasci.github.io/c/ambiance/index.html,180 points,evakhoury,93 comments
+Show HN: Firefox in WebAssembly,https://developer.puter.com/labs/firefox-wasm/,150 points,coolelectronics,86 comments
+"MITS: Rockets, Calculators, and Personal Computers",https://www.abortretry.fail/p/micro-instrumentation-and-telemetry,39 points,BirAdam,3 comments
+Show HN: E-- – A language you dial between English and Python,https://github.com/frmoded/e--,17 points,OdedF,14 comments
+Sleep regularity is a stronger predictor of mortality risk than sleep duration (2023),https://academic.oup.com/sleep/article/47/1/zsad253/7280269,670 points,bilsbie,349 comments
+"My midlife crisis Corolla is fast, furious, and modded",https://www.zocalopublicsquare.org/my-midlife-crisis-corolla-fast-furious-fully-modded/,167 points,gmays,361 comments
+Briar is in maintenance mode,https://briarproject.org/news/2026-maintenance-mode/,153 points,ristello,96 comments
+"Agentty – A drop-in alternative to claude-code, written in C++26. 11.0 MB binary",https://github.com/1ay1/agentty,16 points,tfeayush,nan
+"Open-source memory for coding agents, synced over SSH",https://github.com/vshulcz/deja-vu/,113 points,vshulcz,29 comments
+The Memory Heist,https://www.ayush.digital/blog/the-memory-heist,91 points,eieio,9 comments
+"11,700 Free Photos from John Margolies' Archive of Americana Architecture",https://www.openculture.com/2026/07/free-photos-from-john-margolies-archive-of-americana-architecture.html,9 points,gslin,1 comment
+Show HN: Low-latency local LLM runner via OpenJDK Panama FFM (Java 22),https://github.com/projectargus-cc/libargus.cc,31 points,KingJoker,4 comments
+Telegram Serverless,https://core.telegram.org/bots/serverless,184 points,soheilpro,95 comments
+The Conservationist Who Turned 40 Terabytes of Public Data into a Video Game,https://blog.exe.dev/meet-the-conservationist-who-turned-40-terabytes-of-government-data-into-a-video-game,100 points,bryanmikaelian,16 comments
+The Anti-Mac User Interface (1996),https://www.nngroup.com/articles/anti-mac-interface/,60 points,ninglor,20 comments
+Jurassic Park computers in excruciating detail,https://fabiensanglard.net/jurrasic_park_computers/index.html,877 points,vinhnx,231 comments
+"ArcBrush 1.5 – Node-based image editor (OCIO, OpenEXR, 97 nodes)",https://arcbrush.com/press/arcbrush-1-5/,3 points,albiabia,nan
+OpenAI loses trademark dispute at EU court,https://dpa-international.com/economics/urn:newsml:dpa.com:20090101:260715-930-389143/,224 points,hermanzegerman,145 comments
+Syncthing for Dotfiles: Sync vs. Manage,https://sumguy.com/syncthing-for-dotfiles/,4 points,twp,nan
+Launch HN: Coasty (YC S26) – An API for computer-use agents,https://coasty.ai/docs,30 points,nkov47,7 comments
+Fuse – an open source MCP/CLI tool to speed up Claude Code on C# codebases,https://github.com/Litenova-Solutions/Fuse,14 points,litenova,2 comments
+Manual Work Is a Bug,https://queue.acm.org/detail.cfm?id=3197520,6 points,Anon84,1 comment

@@ -1,0 +1,11 @@
+﻿no,website,deskripsi,jumlah_record,status,waktu_detik,file_csv
+1,quotes_toscrape,"Kutipan (quotes), penulis, dan tag",50,SUKSES,6.35,quotes_toscrape.csv
+2,books_toscrape,"Judul buku, harga, rating, dan status stok",50,SUKSES,4.8,books_toscrape.csv
+3,scrapethissite_countries,"Nama negara, ibu kota, populasi, dan luas wilayah",50,SUKSES,1.94,scrapethissite_countries.csv
+4,scrapethissite_hockey,Statistik tim hoki per tahun,50,SUKSES,3.7,scrapethissite_hockey.csv
+5,hackernews,"Judul berita, poin, dan jumlah komentar dari Hacker News",50,SUKSES,11.22,hackernews.csv
+6,wikipedia_population,Daftar negara berdasarkan jumlah populasi,50,SUKSES,0.78,wikipedia_population.csv
+7,github_trending,Repository yang sedang trending di GitHub,13,SEBAGIAN,1.89,github_trending.csv
+8,reddit_python,Postingan terbaru dari subreddit r/Python,50,SUKSES,5.37,reddit_python.csv
+9,quotes_toscrape_js,Versi quotes.toscrape.com yang kontennya dirender lewat JavaScript,50,SUKSES,32.63,quotes_toscrape_js.csv
+10,webscraperio_ecommerce,"Katalog produk elektronik (laptop, tablet, ponsel)",50,SUKSES,11.24,webscraperio_ecommerce.csv
